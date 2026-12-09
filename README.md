@@ -1,40 +1,29 @@
-# Youssef Amr Abdelkader
+### Youssef Amr Abdelkader
 
-**Computer Science & Engineering @ German University in Cairo (GUC)**  
-📍  Cairo, Egypt | 📫 youssefamrabdelkader@gmail.com | 🔗 LinkedIn: https://www.linkedin.com/in/youssef-amr-abdelkader
+Computer Science & Engineering student at the German University in Cairo (GUC). I build backend and full-stack web apps, relational databases, and real-time systems, and I'm currently exploring applied AI and technology consulting.
 
----
-
-### Engineering Focus & Technical Stack
-
-- **Languages:** Python, Java, SQL (T-SQL), C, VHDL, Haskell, Prolog, MATLAB
-- **Backend & Data Engineering:** Microsoft SQL Server, Relational Schema & EERD Design, ACID Stored Procedures, TCP/UDP Socket Programming
-- **Architecture & Scientific Computing:** Object-Oriented Design (SOLID, MVC), JavaFX, JUnit, NumPy, SciPy (FFT Signal Processing), ModelSim, Logisim, Linux
+Cairo, Egypt | [youssefamrabdelkader@gmail.com](mailto:youssefamrabdelkader@gmail.com) | [LinkedIn](https://www.linkedin.com/in/youssef-amr-abdelkader)
 
 ---
 
-### Featured Systems & Repositories
+### Projects
 
-| Repository / System | Stack | Status |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **door-dash-engine — DooR DasH: Turn-Based Strategy & GUI Engine**<br>10-package OOP engine & 1400x900 JavaFX GUI across a 10x10 serpentine grid with custom checked exceptions and CSV data loading. | `Java`, `JavaFX`, `MVC`, `JUnit` | ✅ Complete |
-| **fft-audio-matching — FFT Audio Fingerprinting & Signal Matching Engine**<br>Frequency-domain acoustic matching pipeline using one-sided FFT spectra and sliding-window L2 cosine similarity. | `Python`, `SciPy`, `NumPy`, `Matplotlib` | ✅ Complete |
-| **restaurant-constraint-engine — Restaurant Operations & Constraint-Satisfaction Engine**<br>Declarative Prolog reservation scheduler (`schedule_all_reservations`) and pure functional Haskell supply/expense engine. | `Prolog`, `Haskell` | ✅ Complete |
-| **16bit-cpu-vhdl — 16-Bit Custom CPU Architecture & VHDL Hardware**<br>256x16 RAM 16-bit processor with 7-op ALU and hardwired RTL control unit in Logisim + VHDL FSM vehicle controller. | `VHDL`, `Logisim`, `ModelSim` | ✅ Complete |
-| **Multi-Vendor Local Delivery & Fulfillment System**<br>25-table normalized MS SQL Server schema, EERD, and transactional T-SQL stored procedures (`Checkout_Cart`, `Reconcile_Order_Totals`). | `MS SQL Server`, `T-SQL`, `EERD` | 🚧 Active Build (Fall 2026) |
-| **Real-Time Multi-Protocol Client-Server Messaging System**<br>Concurrent TCP/UDP socket server with offline-to-online queue sync and custom application-layer framing. | `Python/Java Sockets`, `TCP/UDP` | 🚧 Active Build (Fall 2026) |
+| [**YallaDrop**](https://github.com/youssx-f/yalladrop) | Multi-vendor delivery and fulfillment web app (Team Lead). 25-table MS SQL Server schema, 48 stored procedures, 4 role portals, Chart.js analytics, and a 38-check API test suite. | MS SQL Server (T-SQL), Node.js, Express, JavaScript, Chart.js |
+| [**LAN E2EE Messaging**](https://github.com/abdallah-moh1/networks-project) | Encrypted local Wi-Fi chat app. Built the pure-ASGI request timing middleware, rolling-window telemetry collector, O(1) presence user directory, and live `/metrics` dashboard. | Python, FastAPI, WebSockets, PostgreSQL, React, TypeScript |
+| **SANAD** *(Private repo)* | 3D WebGL rooftop solar simulator covering 18,559 buildings in Nasr City across 4 backup tiers. Built Building Compare, Upgrade Lab, roof-area overrides, and bilingual EN/AR RTL outage simulation. | TypeScript, React, deck.gl, MapLibre, Vitest, QGIS |
+| [**DooR DasH**](https://github.com/youssx-f/door-dash-engine) | Turn-based strategy board game on a 10x10 grid with an MVC engine, 4 monster roles, 5 card types, and an animated JavaFX UI. | Java, JavaFX, MVC |
+| [**16-Bit Logisim CPU**](https://github.com/youssx-f/16bit-logisim-cpu) | Single-bus 16-bit CPU simulated in Logisim with 256x16 RAM, 6 registers, 7-op ALU, and a hardwired RTL control unit. | Logisim, RTL, Digital Logic |
 
-<!--
-**youssx-f/youssx-f** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Smaller coursework repos:** [Restaurant Reservation & Expense Tools](https://github.com/youssx-f/restaurant-constraint-engine) (SWI-Prolog, Haskell) | [FFT Audio Clip Matching](https://github.com/youssx-f/fft-audio-matching) (Python, NumPy, SciPy)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+- **Languages:** Python, TypeScript, JavaScript, Java, SQL (T-SQL, PostgreSQL), C, C++
+- **Web & Backend:** FastAPI, Node.js, Express, React, WebSockets, REST APIs, JavaFX, deck.gl, MapLibre, Chart.js
+- **Tools & Testing:** Git, Vitest, JUnit, Python `unittest`, Postman, QGIS, Logisim
+
+Looking for internships in **Software Engineering**, **Technology Consulting**, or **Applied AI**.
